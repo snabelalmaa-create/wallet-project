@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<title>محفظة المشروع والشركاء - نسخة كاملة</title>
+<style>
+:root{--bg:#0f172a;--card:#111827;--card2:#020617;--line:#334155;--text:#f8fafc;--muted:#94a3b8;--green:#22c55e;--blue:#38bdf8;--red:#ef4444;--amber:#f59e0b;--violet:#a78bfa}
+*{box-sizing:border-box;font-family:Tahoma,Arial,sans-serif}body{margin:0;background:linear-gradient(180deg,#0f172a,#020617);color:var(--text);font-size:16px;font-weight:700}header{position:sticky;top:0;z-index:10;background:rgba(15,23,42,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:18px 14px;text-align:center}h1{margin:0;font-size:28px}.sub{color:var(--muted);margin-top:8px;font-size:15px}.wrap{padding:14px;max-width:900px;margin:auto}.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}.tab{border:1px solid var(--line);background:#111827;color:#fff;border-radius:16px;padding:12px 8px;font-size:14px;cursor:pointer}.tab.active{background:#1e293b;border-color:#60a5fa}.card{background:rgba(17,24,39,.92);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:14px;box-shadow:0 10px 28px rgba(0,0,0,.2)}.title{font-size:24px;text-align:center;margin:4px 0 18px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:14px}label{display:block;margin-bottom:8px;color:#e2e8f0;font-size:17px}input,select,textarea{width:100%;border:1px solid #475569;border-radius:18px;background:#020617;color:#fff;padding:15px;font-size:16px;font-weight:700;outline:none}textarea{min-height:90px;resize:vertical}.withBtn{display:flex;gap:8px;align-items:center}.withBtn select{flex:1}.plus{width:54px;height:54px;border:0;border-radius:16px;background:var(--green);color:white;font-size:28px;font-weight:900;cursor:pointer}.btn{width:100%;border:0;border-radius:18px;padding:16px;color:#fff;font-size:20px;font-weight:900;cursor:pointer;margin-top:8px}.save{background:var(--green)}.clear{background:#475569}.danger{background:var(--red)}.smallBtn{border:0;border-radius:12px;padding:9px 12px;color:#fff;font-weight:900;cursor:pointer}.edit{background:#2563eb}.del{background:#dc2626}.print{background:#7c3aed}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.kpi{background:#020617;border:1px solid var(--line);border-radius:18px;padding:12px;text-align:center}.kpi .v{font-size:22px;margin-top:6px}.list{display:flex;flex-direction:column;gap:10px}.row{background:#020617;border:1px solid var(--line);border-radius:18px;padding:12px}.rowTop{display:flex;justify-content:space-between;gap:8px;align-items:center}.muted{color:var(--muted);font-size:13px}.amt{font-size:20px;color:#86efac}.hidden{display:none!important}.actions{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}.badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 10px;margin-top:6px;font-size:13px;background:#1e293b}.owner{color:#fde68a}.project{color:#bfdbfe}.search{margin-bottom:10px}.toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:#16a34a;color:#fff;padding:18px 26px;border-radius:18px;box-shadow:0 10px 40px #0008;z-index:99;display:none;text-align:center;font-size:20px}.modal{position:fixed;inset:0;background:#0009;z-index:50;display:none;align-items:center;justify-content:center;padding:16px}.modalBox{width:100%;max-width:460px;background:#111827;border:1px solid var(--line);border-radius:22px;padding:18px}.modalBtns{display:grid;grid-template-columns:1fr 1fr;gap:8px}.linkBtn{display:inline-block;text-align:center;text-decoration:none;background:#0ea5e9;color:white;border-radius:16px;padding:14px 18px;margin-top:8px;width:100%}.tabIcon{display:block;font-size:22px;margin-bottom:5px}.tabText{display:block}.tab{min-height:64px}.smallBtn:active,.plus:active,.btn:active,.tab:active{transform:scale(.98)}
+@media(min-width:901px){
+  body{padding-right:172px}
+  header{padding-right:190px}
+  .wrap{max-width:1100px}
+  .tabs{position:fixed;right:18px;top:106px;width:136px;z-index:30;display:flex;flex-direction:column;gap:12px;margin:0}
+  .tab{width:136px;height:104px;border-radius:24px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.28);font-size:15px;line-height:1.25;border-width:2px}
+  .tabIcon{font-size:38px;margin:0 0 8px}
+  .tab.active{background:linear-gradient(180deg,#1e3a8a,#1e293b);border-color:#93c5fd}
+  .card{border-radius:26px;padding:22px}
+}
+@media(max-width:650px){h1{font-size:24px}.tabs{grid-template-columns:repeat(2,1fr)}.grid,.kpis{grid-template-columns:1fr}.title{font-size:22px}}
+@media print{body{background:white;color:black}.tabs,button,.search,header .sub{display:none!important}.card,.row{border:1px solid #999;background:white;color:black;box-shadow:none}input,select,textarea{border:0;background:white;color:black}.wrap{max-width:none}.hidden{display:block!important}}
+</style>
+</head>
+<body>
+<header><h1>💼 محفظة المشروع والشركاء</h1><div class="sub">شحن المحفظة حسب الطرف + المصروفات + المؤجر + التقارير</div></header>
+<div class="wrap">
+  <div class="kpis">
+    <div class="kpi">رصيد المحفظة<div id="walletBalance" class="v">0</div></div>
+    <div class="kpi">إجمالي الوارد<div id="totalIn" class="v">0</div></div>
+    <div class="kpi">إجمالي المصروفات<div id="totalOut" class="v">0</div></div>
+  </div>
+  <div class="tabs">
+    <button type="button" class="tab active" onclick="showPage('charge',this)"><span class="tabIcon">💰</span><span class="tabText">شحن المحفظة</span></button>
+    <button type="button" class="tab" onclick="showPage('expense',this)"><span class="tabIcon">🧾</span><span class="tabText">المصروفات</span></button>
+    <button type="button" class="tab" onclick="showPage('parties',this)"><span class="tabIcon">👥</span><span class="tabText">الأطراف</span></button>
+    <button type="button" class="tab" onclick="showPage('reports',this)"><span class="tabIcon">📊</span><span class="tabText">التقارير</span></button>
+  </div>
+
+  <section id="charge" class="card page">
+    <div class="title">💰 شحن المحفظة</div>
+    <input type="hidden" id="editId">
+    <div class="grid"><div class="field"><label>التاريخ</label><input id="date" type="date"></div><div class="field"><label>المبلغ</label><input id="amount" type="number" min="0" step="0.01" placeholder="0"></div></div>
+    <div class="field"><label>الطرف الذي جاءت منه الفلوس</label><div class="withBtn"><select id="party"></select><button class="plus" onclick="openPartyModal()">+</button></div></div>
+    <div class="field"><label>نوع الوارد</label><select id="incomeType"><option>دفعة من شركاء سنابل المع</option><option>سلفة من طرف خارجي</option><option>تمويل مشروع</option><option>إيداع نقدي</option><option>أخرى</option></select></div>
+    <div class="field"><label>مصدر المبلغ</label><select id="source"><option>حساب الادخار</option><option>نقداً</option><option>تحويل بنكي</option><option>حساب جاري</option><option>أخرى</option></select></div>
+    <div class="field"><label>البيان</label><textarea id="note" placeholder="اكتب تفاصيل العملية"></textarea></div>
+    <button class="btn save" onclick="saveCharge()">💾 حفظ العملية</button><button class="btn clear" onclick="clearCharge()">تنظيف الحقول</button>
+    <div class="title" style="font-size:20px;margin-top:22px">📋 تفاصيل شحن المحفظة</div>
+    <div class="grid">
+      <div class="field"><label>فلترة حسب الطرف</label><select id="chargePartyFilter" onchange="renderChargesList()"><option value="all">كل الأطراف</option></select></div>
+      <div class="field"><label>بحث</label><input class="search" id="chargeSearch" oninput="renderChargesList()" placeholder="ابحث باسم الطرف أو المصدر أو البيان"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
+      <button class="btn print" onclick="printCharges()">🖨️ طباعة تفاصيل الشحن</button>
+      <button class="btn save" onclick="exportChargesCSV()">📥 تصدير الشحن CSV</button>
+    </div>
+    <div id="chargesList" class="list"></div>
+  </section>
+
+  <section id="expense" class="card page hidden">
+    <div class="title">🧾 المصروفات</div>
+    <input type="hidden" id="expEditId">
+    <div class="grid"><div class="field"><label>التاريخ</label><input id="expDate" type="date"></div><div class="field"><label>المبلغ</label><input id="expAmount" type="number" min="0" step="0.01" placeholder="0"></div></div>
+    <div class="field"><label>بند المصروف</label><input id="expItem" placeholder="مثال: شراء حديد وجسور للمكيفات"></div>
+    <div class="field"><label>الجهة / المورد</label><input id="expVendor" placeholder="اسم المورد أو الجهة"></div>
+    <div class="field"><label>نوع المصروف</label><select id="expType"><option value="project">مصروف على المشروع</option><option value="owner">مصروف يخص المؤجر</option></select></div>
+    <div class="field"><label>البيان</label><textarea id="expNote" placeholder="تفاصيل المصروف"></textarea></div>
+    <button class="btn save" onclick="saveExpense()">💾 حفظ المصروف</button><button class="btn clear" onclick="clearExpense()">تنظيف الحقول</button>
+    <div class="title" style="font-size:20px;margin-top:22px">📋 استعراض المصروفات</div>
+    <div class="grid">
+      <div class="field"><label>فلترة نوع المصروف</label><select id="expenseTypeFilter" onchange="renderExpensesList()"><option value="all">كل المصروفات</option><option value="project">مصروفات المشروع</option><option value="owner">مصروفات تخص المؤجر</option></select></div>
+      <div class="field"><label>بحث</label><input class="search" id="expenseSearch" oninput="renderExpensesList()" placeholder="ابحث في المصروفات بالاسم أو المورد أو البيان"></div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px">
+      <button class="btn print" onclick="printExpenses()">🖨️ طباعة المصروفات</button>
+      <button class="btn save" onclick="exportExpensesCSV()">📥 تصدير المصروفات CSV</button>
+    </div>
+    <div id="expensesList" class="list"></div>
+  </section>
+
+  <section id="parties" class="card page hidden"><div class="title">👥 الأطراف</div><input class="search" id="partySearch" oninput="renderParties()" placeholder="ابحث عن طرف"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px"><button class="btn print" onclick="printParties()">🖨️ طباعة الأطراف</button><button class="btn save" onclick="exportPartiesCSV()">📥 تصدير الأطراف CSV</button></div><div id="partiesList" class="list"></div></section>
+  <section id="reports" class="card page hidden"><div class="title">📊 التقارير</div><div class="kpis"><div class="kpi">مصروفات المشروع<div id="projectOut" class="v">0</div></div><div class="kpi">مصروفات المؤجر<div id="ownerOut" class="v">0</div></div><div class="kpi">إجمالي المصروفات<div id="reportTotalOut" class="v">0</div></div></div><input class="search" id="search" oninput="renderAll()" placeholder="ابحث باسم الطرف أو البيان أو المصروف"><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><button class="btn print" onclick="window.print()">🖨️ طباعة PDF</button><button class="btn save" onclick="exportCSV()">📥 تصدير Excel CSV</button></div><button class="btn danger" onclick="resetProgram()">🧹 تصفير البرنامج بالكامل</button><div class="title" style="font-size:20px">آخر العمليات</div><div id="records" class="list"></div></section>
+</div>
+
+<div id="toast" class="toast"></div>
+<div id="partyModal" class="modal"><div class="modalBox"><div class="title">➕ إضافة طرف جديد</div><div class="field"><label>اسم الطرف</label><input id="newPartyName" placeholder="مثال: سنابل المع / شريك / شخص"></div><div class="modalBtns"><button class="btn save" onclick="addParty()">حفظ</button><button class="btn clear" onclick="closePartyModal()">إلغاء</button></div></div></div>
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+import { getFirestore, collection, doc, setDoc, deleteDoc, onSnapshot, getDocs, writeBatch, query, where, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyCuov0sKBHMNp_VdnP4o-v7atMM0ftQi6s",
+  authDomain: "alshreme-hotel.firebaseapp.com",
+  projectId: "alshreme-hotel",
+  storageBucket: "alshreme-hotel.firebasestorage.app",
+  messagingSenderId: "998997862702",
+  appId: "1:998997862702:web:391d3b1a78c63ca7ad32bf",
+  measurementId: "G-WYQ6F4SFQ0"
+};
+
+const app = initializeApp(firebaseConfig);
+const fs = getFirestore(app);
+const colParties = collection(fs,'wallet_parties');
+const colCharges = collection(fs,'wallet_charges');
+const colExpenses = collection(fs,'wallet_expenses');
+const emptyDB={parties:[],charges:[],expenses:[]};
+let db={...emptyDB};
+let ready=false;
+
+function today(){return new Date().toISOString().slice(0,10)}
+function toast(t){let x=document.getElementById('toast');x.textContent=t;x.style.display='block';setTimeout(()=>x.style.display='none',1800)}
+function fmt(n){return Number(n||0).toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:2})}
+function esc(v){return String(v??'').replace(/[&<>\"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+function makeId(){return Date.now().toString()+Math.floor(Math.random()*9999)}
+function normalizePartyDoc(d){let x=d.data();return {id:d.id,name:x.name||d.id}}
+function normalizeOpDoc(d){let x=d.data();return {...x,id:d.id}}
+function renderAfterSync(){renderAll(); if(!ready){ready=true; toast('تم الاتصال بالمزامنة السحابية ✅')}}
+
+onSnapshot(colParties, snap=>{db.parties=snap.docs.map(normalizePartyDoc).sort((a,b)=>a.name.localeCompare(b.name,'ar'));renderAfterSync();}, err=>toast('تأكد من تفعيل Firestore: '+err.message));
+onSnapshot(colCharges, snap=>{db.charges=snap.docs.map(normalizeOpDoc).sort((a,b)=>String(b.id).localeCompare(String(a.id)));renderAfterSync();}, err=>toast('خطأ في شحن المحفظة: '+err.message));
+onSnapshot(colExpenses, snap=>{db.expenses=snap.docs.map(normalizeOpDoc).sort((a,b)=>String(b.id).localeCompare(String(a.id)));renderAfterSync();}, err=>toast('خطأ في المصروفات: '+err.message));
+
+if(window.date)date.value=today(); if(window.expDate)expDate.value=today();
+
+window.showPage=function(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));let b=btn||document.querySelector(`.tab[onclick*=\"${id}\"]`); if(b)b.classList.add('active');renderAll();window.scrollTo({top:0,behavior:'smooth'});}
+window.openPartyModal=function(){newPartyName.value='';partyModal.style.display='flex';setTimeout(()=>newPartyName.focus(),100)}
+window.closePartyModal=function(){partyModal.style.display='none'}
+
+function partyNames(){return db.parties.map(p=>p.name)}
+function partyObjByIndex(i){let q=(partySearch?.value||'').trim();return db.parties.filter(p=>p.name.includes(q))[i]}
+function renderPartySelect(){
+  const current=party?.value||'';
+  party.innerHTML='<option value="">اختر الطرف</option>'+db.parties.map(p=>`<option>${esc(p.name)}</option>`).join('');
+  if(current) party.value=current;
+  let f=document.getElementById('chargePartyFilter');
+  if(f){let c=f.value||'all';f.innerHTML='<option value="all">كل الأطراف</option>'+db.parties.map(p=>`<option>${esc(p.name)}</option>`).join('');f.value=partyNames().includes(c)?c:'all';}
+}
+
+window.addParty=async function(){let n=newPartyName.value.trim();if(!n)return toast('اكتب اسم الطرف'); if(partyNames().includes(n)){party.value=n; closePartyModal(); return toast('الطرف موجود وتم اختياره ✅')} let id=makeId(); await setDoc(doc(fs,'wallet_parties',id),{name:n,createdAt:serverTimestamp()}); party.value=n; closePartyModal(); toast('تم إضافة الطرف ✅')}
+window.renameParty=async function(i){let p=partyObjByIndex(i);if(!p)return toast('لم يتم العثور على الطرف');let old=p.name;let n=prompt('تعديل اسم الطرف',old);if(!n)return;n=n.trim();if(!n)return toast('اكتب اسم الطرف');if(partyNames().includes(n)&&n!==old)return toast('هذا الطرف موجود مسبقاً');
+  await setDoc(doc(fs,'wallet_parties',p.id),{name:n,updatedAt:serverTimestamp()},{merge:true});
+  const qs=await getDocs(query(colCharges,where('party','==',old))); const batch=writeBatch(fs); qs.forEach(d=>batch.update(d.ref,{party:n,updatedAt:serverTimestamp()})); await batch.commit(); toast('تم تعديل الطرف ✅')}
+window.deleteParty=async function(i){let p=partyObjByIndex(i);if(!p)return toast('لم يتم العثور على الطرف');let hasOps=db.charges.some(c=>c.party==p.name);if(hasOps)return toast('لا يمكن حذف طرف عليه عمليات محفوظة'); if(confirm('هل تريد حذف هذا الطرف؟')){await deleteDoc(doc(fs,'wallet_parties',p.id));if(party.value===p.name)party.value='';toast('تم حذف الطرف ✅')}}
+function renderParties(){let q=(partySearch?.value||'').trim(); partiesList.innerHTML=''; db.parties.filter(p=>p.name.includes(q)).forEach((p,i)=>{let div=document.createElement('div');div.className='row';let paid=db.charges.filter(c=>c.party==p.name).reduce((a,c)=>a+Number(c.amount||0),0);div.innerHTML=`<div class="rowTop"><div>${esc(p.name)}<div class="muted">إجمالي ما دفع: ${fmt(paid)}</div></div><div class="actions"><button class="smallBtn edit" onclick="renameParty(${i})">تعديل</button><button class="smallBtn del" onclick="deleteParty(${i})">حذف</button></div></div>`;partiesList.appendChild(div)})}
+
+window.saveCharge=async function(){let id=editId.value||makeId();let obj={date:date.value,amount:Number(amount.value||0),party:party.value,type:incomeType.value,source:source.value,note:note.value,updatedAt:serverTimestamp()};if(!obj.amount||!obj.party)return toast('أدخل المبلغ والطرف'); if(!editId.value)obj.createdAt=serverTimestamp(); await setDoc(doc(fs,'wallet_charges',id),obj,{merge:true}); clearCharge(); toast('تم حفظ العملية ومزامنتها ✅')}
+window.clearCharge=function(){editId.value='';date.value=today();amount.value='';party.value='';incomeType.selectedIndex=0;source.selectedIndex=0;note.value=''}
+window.saveExpense=async function(){let id=expEditId.value||makeId();let obj={date:expDate.value,amount:Number(expAmount.value||0),item:expItem.value,vendor:expVendor.value,type:expType.value||'project',note:expNote.value,updatedAt:serverTimestamp()};if(!obj.amount||!obj.item)return toast('أدخل المبلغ وبند المصروف'); if(!expEditId.value)obj.createdAt=serverTimestamp(); await setDoc(doc(fs,'wallet_expenses',id),obj,{merge:true}); clearExpense(); toast('تم حفظ المصروف ومزامنته ✅')}
+window.clearExpense=function(){expEditId.value='';expDate.value=today();expAmount.value='';expItem.value='';expVendor.value='';expType.value='project';expNote.value=''}
+window.editCharge=function(id){let c=db.charges.find(x=>x.id==id);if(!c)return;showPage('charge',document.querySelectorAll('.tab')[0]);editId.value=c.id;date.value=c.date;amount.value=c.amount;party.value=c.party;incomeType.value=c.type;source.value=c.source;note.value=c.note||''}
+window.editExpense=function(id){let e=db.expenses.find(x=>x.id==id);if(!e)return;showPage('expense',document.querySelectorAll('.tab')[1]);expEditId.value=e.id;expDate.value=e.date;expAmount.value=e.amount;expItem.value=e.item;expVendor.value=e.vendor;expType.value=e.type||'project';expNote.value=e.note||''}
+window.delCharge=async function(id){if(confirm('حذف العملية؟')){await deleteDoc(doc(fs,'wallet_charges',id));toast('تم الحذف ✅')}}
+window.delExpense=async function(id){if(confirm('حذف المصروف؟')){await deleteDoc(doc(fs,'wallet_expenses',id));toast('تم الحذف ✅')}}
+function expenseTypeName(t){return (t==='owner')?'مصروف يخص المؤجر':'مصروف على المشروع'}
+window.expenseTypeName=expenseTypeName;
+
+function renderExpensesList(){let q=(document.getElementById('expenseSearch')?.value||'').trim();let type=(document.getElementById('expenseTypeFilter')?.value||'all');let el=document.getElementById('expensesList');if(!el)return;let arr=[...db.expenses].sort((a,b)=>String(b.id).localeCompare(String(a.id)));arr=arr.filter(x=>(type==='all'||(x.type||'project')===type));arr=arr.filter(x=>!q || JSON.stringify(x).includes(q));el.innerHTML='';if(!arr.length){el.innerHTML='<div class="row muted" style="text-align:center">لا توجد مصروفات حسب البحث</div>';return;}arr.forEach(x=>{let div=document.createElement('div');div.className='row';let cls=(x.type==='owner')?'owner':'project';div.innerHTML=`<div class="rowTop"><div>🧾 ${esc(x.item)}<div class="muted">${esc(x.date)} - ${esc(x.vendor||'بدون مورد')}</div><span class="badge ${cls}">${expenseTypeName(x.type||'project')}</span></div><div style="color:#fca5a5;font-size:20px">-${fmt(x.amount)}</div></div><div class="muted">${esc(x.note||'')}</div><div class="actions"><button class="smallBtn edit" onclick="editExpense('${x.id}')">تعديل</button><button class="smallBtn del" onclick="delExpense('${x.id}')">حذف</button></div>`;el.appendChild(div);});}
+function getFilteredCharges(){let q=(document.getElementById('chargeSearch')?.value||'').trim();let p=(document.getElementById('chargePartyFilter')?.value||'all');let arr=[...db.charges].sort((a,b)=>String(b.id).localeCompare(String(a.id)));arr=arr.filter(x=>(p==='all'||x.party===p));arr=arr.filter(x=>!q || JSON.stringify(x).includes(q));return arr;}
+function renderChargesList(){let el=document.getElementById('chargesList');if(!el)return;let arr=getFilteredCharges();el.innerHTML='';if(!arr.length){el.innerHTML='<div class="row muted" style="text-align:center">لا توجد عمليات شحن حسب البحث</div>';return;}arr.forEach(x=>{let div=document.createElement('div');div.className='row';div.innerHTML=`<div class="rowTop"><div>💰 ${esc(x.party)}<div class="muted">${esc(x.date)} - ${esc(x.type)} - ${esc(x.source)}</div></div><div class="amt">+${fmt(x.amount)}</div></div><div class="muted">${esc(x.note||'')}</div><div class="actions"><button class="smallBtn edit" onclick="editCharge('${x.id}')">تعديل</button><button class="smallBtn del" onclick="delCharge('${x.id}')">حذف</button></div>`;el.appendChild(div);});}
+window.renderChargesList=renderChargesList;
+function renderRecords(){let q=(search?.value||'').trim();let all=[...db.charges.map(x=>({...x,kind:'وارد'})),...db.expenses.map(x=>({...x,kind:'مصروف'}))].sort((a,b)=>String(b.id).localeCompare(String(a.id)));records.innerHTML='';all.filter(x=>JSON.stringify(x).includes(q)).forEach(x=>{let div=document.createElement('div');div.className='row';if(x.kind=='وارد')div.innerHTML=`<div class="rowTop"><div>💰 ${esc(x.party)}<div class="muted">${esc(x.date)} - ${esc(x.type)} - ${esc(x.source)}</div></div><div class="amt">+${fmt(x.amount)}</div></div><div class="muted">${esc(x.note||'')}</div><div class="actions"><button class="smallBtn edit" onclick="editCharge('${x.id}')">تعديل</button><button class="smallBtn del" onclick="delCharge('${x.id}')">حذف</button></div>`;else div.innerHTML=`<div class="rowTop"><div>🧾 ${esc(x.item)}<div class="muted">${esc(x.date)} - ${esc(x.vendor||'')}</div><span class="badge ${x.type==='owner'?'owner':'project'}">${expenseTypeName(x.type||'project')}</span></div><div style="color:#fca5a5;font-size:20px">-${fmt(x.amount)}</div></div><div class="muted">${esc(x.note||'')}</div><div class="actions"><button class="smallBtn edit" onclick="editExpense('${x.id}')">تعديل</button><button class="smallBtn del" onclick="delExpense('${x.id}')">حذف</button></div>`;records.appendChild(div)});}
+function calc(){let tin=db.charges.reduce((a,c)=>a+Number(c.amount||0),0), tout=db.expenses.reduce((a,c)=>a+Number(c.amount||0),0);let owner=db.expenses.filter(e=>(e.type||'project')==='owner').reduce((a,e)=>a+Number(e.amount||0),0);let project=db.expenses.filter(e=>(e.type||'project')==='project').reduce((a,e)=>a+Number(e.amount||0),0);totalIn.textContent=fmt(tin);totalOut.textContent=fmt(tout);walletBalance.textContent=fmt(tin-tout);if(window.ownerOut)ownerOut.textContent=fmt(owner);if(window.projectOut)projectOut.textContent=fmt(project);if(window.reportTotalOut)reportTotalOut.textContent=fmt(tout)}
+window.resetProgram=async function(){if(confirm('تأكيد تصفير البرنامج بالكامل؟ سيتم حذف البيانات من Firebase على كل الأجهزة.')){const batch=writeBatch(fs);(await getDocs(colParties)).forEach(d=>batch.delete(d.ref));(await getDocs(colCharges)).forEach(d=>batch.delete(d.ref));(await getDocs(colExpenses)).forEach(d=>batch.delete(d.ref));await batch.commit();clearCharge();clearExpense();toast('تم تصفير البرنامج سحابياً ✅')}}
+
+function openPrintWindow(title, bodyHtml){let w=window.open('', '_blank');if(!w){toast('اسمح بالنوافذ المنبثقة للطباعة');return;}w.document.write(`<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(title)}</title><style>*{box-sizing:border-box;font-family:Tahoma,Arial,sans-serif} body{margin:0;background:#fff;color:#111;padding:18px;font-size:14px} h1{text-align:center;margin:0 0 6px;font-size:24px}.meta{text-align:center;color:#555;margin-bottom:16px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}.box{border:1px solid #999;border-radius:10px;padding:10px;text-align:center;font-weight:bold}.box span{display:block;font-size:18px;margin-top:6px} table{width:100%;border-collapse:collapse;margin-top:12px} th,td{border:1px solid #777;padding:8px;text-align:right;vertical-align:top} th{background:#eee}.total{font-weight:bold;background:#f3f4f6}@media print{button{display:none} body{padding:0}.noPrint{display:none}}</style></head><body><button class="noPrint" onclick="window.print()" style="padding:10px 18px;border:0;border-radius:10px;background:#7c3aed;color:white;font-weight:bold;margin-bottom:12px">طباعة</button>${bodyHtml}<script>setTimeout(()=>window.print(),400)<\/script></body></html>`);w.document.close();}
+function getFilteredExpenses(){let q=(document.getElementById('expenseSearch')?.value||'').trim();let type=(document.getElementById('expenseTypeFilter')?.value||'all');let arr=[...db.expenses].sort((a,b)=>String(b.id).localeCompare(String(a.id)));arr=arr.filter(x=>(type==='all'||(x.type||'project')===type));arr=arr.filter(x=>!q || JSON.stringify(x).includes(q));return arr;}
+window.printCharges=function(){let arr=getFilteredCharges();let total=arr.reduce((a,c)=>a+Number(c.amount||0),0);let byParty={};arr.forEach(c=>{byParty[c.party]=(byParty[c.party]||0)+Number(c.amount||0)});let partySummary=Object.keys(byParty).map(p=>`<tr><td>${esc(p)}</td><td>${fmt(byParty[p])}</td></tr>`).join('') || '<tr><td colspan="2" style="text-align:center">لا توجد أطراف</td></tr>';let rows=arr.map((c,i)=>`<tr><td>${i+1}</td><td>${esc(c.date)}</td><td>${esc(c.party)}</td><td>${esc(c.type||'')}</td><td>${esc(c.source||'')}</td><td>${fmt(c.amount)}</td><td>${esc(c.note||'')}</td></tr>`).join('') || '<tr><td colspan="7" style="text-align:center">لا توجد عمليات شحن</td></tr>';openPrintWindow('تقرير شحن المحفظة', `<h1>تقرير تفاصيل شحن المحفظة</h1><div class="meta">تاريخ الطباعة: ${today()}</div><div class="summary"><div class="box">عدد العمليات<span>${arr.length}</span></div><div class="box">إجمالي الشحن<span>${fmt(total)}</span></div><div class="box">رصيد المحفظة الحالي<span>${walletBalance.textContent}</span></div></div><h2 style="font-size:18px;margin-top:18px">ملخص الشحن حسب الطرف</h2><table><thead><tr><th>الطرف</th><th>إجمالي الشحن</th></tr></thead><tbody>${partySummary}<tr class="total"><td>الإجمالي</td><td>${fmt(total)}</td></tr></tbody></table><h2 style="font-size:18px;margin-top:18px">تفاصيل العمليات</h2><table><thead><tr><th>#</th><th>التاريخ</th><th>الطرف</th><th>نوع الوارد</th><th>مصدر المبلغ</th><th>المبلغ</th><th>البيان</th></tr></thead><tbody>${rows}<tr class="total"><td colspan="5">الإجمالي</td><td>${fmt(total)}</td><td></td></tr></tbody></table>`);}
+window.printExpenses=function(){let arr=getFilteredExpenses();let total=arr.reduce((a,e)=>a+Number(e.amount||0),0);let owner=arr.filter(e=>(e.type||'project')==='owner').reduce((a,e)=>a+Number(e.amount||0),0);let project=arr.filter(e=>(e.type||'project')==='project').reduce((a,e)=>a+Number(e.amount||0),0);let rows=arr.map((e,i)=>`<tr><td>${i+1}</td><td>${esc(e.date)}</td><td>${esc(e.item)}</td><td>${esc(e.vendor||'')}</td><td>${esc(expenseTypeName(e.type||'project'))}</td><td>${fmt(e.amount)}</td><td>${esc(e.note||'')}</td></tr>`).join('') || '<tr><td colspan="7" style="text-align:center">لا توجد مصروفات</td></tr>';openPrintWindow('تقرير المصروفات', `<h1>تقرير المصروفات</h1><div class="meta">تاريخ الطباعة: ${today()}</div><div class="summary"><div class="box">مصروفات المشروع<span>${fmt(project)}</span></div><div class="box">مصروفات المؤجر<span>${fmt(owner)}</span></div><div class="box">الإجمالي<span>${fmt(total)}</span></div></div><table><thead><tr><th>#</th><th>التاريخ</th><th>بند المصروف</th><th>الجهة / المورد</th><th>النوع</th><th>المبلغ</th><th>البيان</th></tr></thead><tbody>${rows}<tr class="total"><td colspan="5">الإجمالي</td><td>${fmt(total)}</td><td></td></tr></tbody></table>`);}
+function getFilteredParties(){let q=(partySearch?.value||'').trim();return db.parties.filter(p=>p.name.includes(q));}
+window.printParties=function(){let arr=getFilteredParties();let rows=arr.map((p,i)=>{let paid=db.charges.filter(c=>c.party==p.name).reduce((a,c)=>a+Number(c.amount||0),0);return `<tr><td>${i+1}</td><td>${esc(p.name)}</td><td>${fmt(paid)}</td></tr>`}).join('') || '<tr><td colspan="3" style="text-align:center">لا توجد أطراف</td></tr>';let total=arr.reduce((a,p)=>a+db.charges.filter(c=>c.party==p.name).reduce((s,c)=>s+Number(c.amount||0),0),0);openPrintWindow('تقرير الأطراف', `<h1>تقرير الأطراف</h1><div class="meta">تاريخ الطباعة: ${today()}</div><div class="summary"><div class="box">عدد الأطراف<span>${arr.length}</span></div><div class="box">إجمالي الوارد من الأطراف<span>${fmt(total)}</span></div><div class="box">رصيد المحفظة الحالي<span>${walletBalance.textContent}</span></div></div><table><thead><tr><th>#</th><th>اسم الطرف</th><th>إجمالي ما دفع</th></tr></thead><tbody>${rows}<tr class="total"><td colspan="2">الإجمالي</td><td>${fmt(total)}</td></tr></tbody></table>`);}
+function downloadCSV(rows,name){let csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=name;a.click()}
+window.exportChargesCSV=function(){let arr=getFilteredCharges();let rows=[['التاريخ','الطرف','نوع الوارد','مصدر المبلغ','المبلغ','البيان']];arr.forEach(c=>rows.push([c.date,c.party,c.type||'',c.source||'',c.amount,c.note||'']));downloadCSV(rows,'تقرير_شحن_المحفظة.csv')}
+window.exportExpensesCSV=function(){let arr=getFilteredExpenses();let rows=[['التاريخ','بند المصروف','الجهة/المورد','نوع المصروف','المبلغ','البيان']];arr.forEach(e=>rows.push([e.date,e.item,e.vendor||'',expenseTypeName(e.type||'project'),e.amount,e.note||'']));downloadCSV(rows,'تقرير_المصروفات.csv')}
+window.exportPartiesCSV=function(){let arr=getFilteredParties();let rows=[['اسم الطرف','إجمالي ما دفع']];arr.forEach(p=>rows.push([p.name,db.charges.filter(c=>c.party==p.name).reduce((a,c)=>a+Number(c.amount||0),0)]));downloadCSV(rows,'تقرير_الأطراف.csv')}
+window.exportCSV=function(){let rows=[['النوع','التاريخ','الطرف/البند','التصنيف/نوع الوارد','مصدر المبلغ/المورد','المبلغ','البيان']];db.charges.forEach(c=>rows.push(['وارد',c.date,c.party,c.type||'',c.source||'',c.amount,c.note||'']));db.expenses.forEach(e=>rows.push(['مصروف',e.date,e.item,expenseTypeName(e.type||'project'),e.vendor||'',e.amount,e.note||'']));downloadCSV(rows,'تقرير_محفظة_المشروع.csv')}
+function renderAll(){renderPartySelect();renderParties();renderChargesList();renderExpensesList();renderRecords();calc()}
+window.renderAll=renderAll;
+renderAll();
+</script>
+</body>
+</html>
